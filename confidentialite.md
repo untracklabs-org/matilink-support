@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Politique de confidentialité de Matilink
 
-*Dernière mise à jour : 16 novembre 2026*
+*Dernière mise à jour : 1er décembre 2026*
 
 Matilink aide les parents employeurs et les assistantes maternelles à gérer leur contrat de garde. L'application existe sur iPhone et sur Android. Cette politique explique ce qu'elle fait des données sur les deux plateformes. En résumé : **l'éditeur ne collecte, ne reçoit et ne stocke aucune donnée.**
 
@@ -39,8 +39,12 @@ Matilink aide les parents employeurs et les assistantes maternelles à gérer le
 
 - Aucune publicité, aucun traceur, aucune mesure d'audience, aucun outil d'analyse.
 - Aucun compte à créer.
-- **Sur iPhone**, une seule connexion réseau de l'application elle-même, facultative : les **suggestions d'adresses**. Quand vous tapez une adresse, ce texte (et lui seul) est envoyé à la Base Adresse Nationale, service public opéré par l'IGN (data.geopf.fr), pour proposer des adresses existantes. Aucun nom, identifiant ou autre donnée n'est transmis. Vous pouvez désactiver ces suggestions dans Réglages : l'application ne se connecte alors plus à Internet.
-- **Sur Android**, l'application n'a pas l'autorisation d'accéder à Internet : elle ne peut se connecter à aucun serveur. Elle ne propose donc pas de suggestions d'adresses.
+- **Sur iPhone et iPad**, deux connexions réseau de l'application elle-même, toutes deux facultatives :
+  - les **suggestions d'adresses** : quand vous tapez une adresse, ce texte (et lui seul) est envoyé à la Base Adresse Nationale, service public opéré par l'IGN (data.geopf.fr), pour proposer des adresses existantes. Aucun nom, identifiant ou autre donnée n'est transmis ;
+  - l'**avis de nouvelle version** : au plus une fois par jour, l'application demande à l'App Store d'Apple (itunes.apple.com) le numéro de la dernière version publiée de Matilink. La requête ne contient que l'identifiant de l'application, aucune donnée vous concernant.
+
+  Vous pouvez désactiver ces deux options dans Réglages : l'application ne se connecte alors plus à Internet.
+- **Sur Android**, l'application n'a pas l'autorisation d'accéder à Internet : elle ne peut se connecter à aucun serveur. Elle ne propose donc pas de suggestions d'adresses. Pour vous prévenir d'une nouvelle version, elle interroge le Play Store installé sur votre téléphone (service Google Play), sans se connecter elle-même ; cet avis se désactive dans Réglages.
 - Aucun achat, aucun abonnement : l'application est entièrement gratuite. Si des dons facultatifs sont proposés dans une version future, cette page sera mise à jour avant.
 - Les barèmes réglementaires sont livrés avec l'application et mis à jour avec elle.
 
